@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Virtual environment
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+processing*.log
+
+# Output directories
+output_videos/
+
+# Large model files (should be downloaded separately)
+yolov8l.pt
+
+# Input videos (user data)
+input_videos/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Config files (except example)
+.env

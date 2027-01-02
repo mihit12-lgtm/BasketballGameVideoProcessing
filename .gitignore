@@ -24,6 +24,7 @@ Thumbs.db
 # Logs
 *.log
 processing*.log
+kept_reels.txt
 
 # Output directories
 output_videos/
